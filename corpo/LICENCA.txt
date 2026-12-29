@@ -1,0 +1,14 @@
+Figuras 3D do Eu fitness (homem.fig, homem.json, mulher.fig, mulher.json e as imagens da pasta mini)
+Licença: Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br
+
+Músculos e ossos:
+Écorché (github.com/Charleeh/ecorche), CC BY-SA 4.0. Based on BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0,
+and Z-Anatomy by Gauthier Kervyn, CC BY-SA 4.0.
+
+Esqueleto de movimento, cabeça, mãos e pés: MakeHuman / MPFB2 (CC0).
+
+Mudanças feitas: escolha das partes, encaixe em duas figuras (homem e mulher), menos triângulos, junção com cabeça, mãos e pés,
+ligação ao esqueleto de movimento e cores próprias. O programa que faz isso é ferramentas/gerar_corpos.py.
+
+A licença vale para as figuras, não para o resto do app. Sem garantia. Não use para diagnóstico nem tratamento.
